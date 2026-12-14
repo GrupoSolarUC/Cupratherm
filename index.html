@@ -1,458 +1,213 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CupraTherm - Advanced Thermal Energy Solutions</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CupraTherm investiga el almacenamiento de calor para procesos industriales mediante lechos de escoria de cobre.">
+  <title>CupraTherm | Almacenamiento térmico</title>
+  <link rel="icon" href="images/cupratherm.png">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#home" class="logo">CupraTherm</a>
-            <button class="nav-toggle" aria-label="Toggle navigation">
-                <span class="hamburger"></span>
-            </button>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Inicio</a></li>
-                <li><a href="#motivation" class="nav-link">Motivación</a></li>
-                <li><a href="#technology" class="nav-link">Tecnología</a></li>
-                <li><a href="#pilot" class="nav-link">Piloto</a></li>
-                <li><a href="#results" class="nav-link">Resultados</a></li>
-                <li><a href="#control" class="nav-link">Sistema de Control</a></li>
-                <li><a href="#publications" class="nav-link">Publicaciones</a></li>
-            </ul>
-        </div>
-    </nav>
+  <a class="skip" href="#main-content">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="CupraTherm · Inicio">
+        <img src="images/cupratherm.png" alt="" width="76" height="53">
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#technology">Tecnología</a>
+        <a href="#pilot">Piloto</a>
+        <a href="#results">Resultados</a>
+        <a href="#publications">Publicaciones</a>
+        <a class="nav-cta" href="#dashboard">Dashboard</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Hero Section -->
+  <main id="main-content">
     <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>CupraTherm</h1>
-            <p class="tagline">Soluciones Avanzadas de Almacenamiento de Energía Térmica</p>
-            <p class="hero-description">Pioneros en tecnología de almacenamiento de energía térmica de próxima generación para un futuro sustentable</p>
-            <a href="#motivation" class="btn btn-primary">Conoce Más</a>
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Investigación aplicada · Grupo Solar UC</p>
+          <h1>Calor industrial almacenado en escoria de cobre</h1>
+          <p class="hero-intro">CupraTherm convierte excedentes de electricidad renovable en calor industrial almacenado, ayudando a la industria a reducir costos, emisiones y exposición a combustibles fósiles.</p>
+          <div class="actions">
+            <a class="button primary" href="#dashboard">Explorar dashboard <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#technology">Conocer la tecnología</a>
+          </div>
         </div>
+        <figure class="hero-figure">
+          <img src="images/container_fig.svg" alt="Propuesta de almacenamiento térmico modular en contenedor">
+          <figcaption>Concepto modular en contenedor</figcaption>
+        </figure>
+      </div>
     </section>
 
-    <!-- Motivation Section -->
-    <section id="motivation" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Motivación</h2>
-            <div class="motivation-three-columns">
-                <!-- Left Block: Energy Resource -->
-                <div class="energy-block">
-                    <h3 class="block-title">Recurso Energético</h3>
-                    <div class="block-image">
-                        <img src="images/energy_source.svg" alt="Recurso Energético">
-                    </div>
-                    <p class="block-caption">Energía Eléctrica Renovable</p>
-                </div>
-
-                <!-- Center Block: Energy Storage -->
-                <div class="energy-block">
-                    <h3 class="block-title">Almacenamiento de Energía</h3>
-                    <div class="block-image">
-                        <img src="images/packed-bed.svg" alt="Almacenamiento de Energía - Lecho Empaquetado">
-                    </div>
-                    <p class="block-caption">Sistema de Almacenamiento de Energía Térmica</p>
-                </div>
-
-                <!-- Right Block: Energy Demand -->
-                <div class="energy-block">
-                    <h3 class="block-title">Demanda Energética</h3>
-                    <div class="energy-demand-zigzag">
-                        <div class="demand-item demand-odd">
-                            <div class="demand-icon">🏭</div>
-                            <span>Industria</span>
-                        </div>
-                        <div class="demand-item demand-even">
-                            <div class="demand-icon">🔥</div>
-                            <span>Suministro de Calor</span>
-                        </div>
-                        <div class="demand-item demand-odd">
-                            <div class="demand-icon">⚡</div>
-                            <span>Suministro Eléctrico</span>
-                        </div>
-                        <div class="demand-item demand-even">
-                            <div class="demand-icon">🏢</div>
-                            <span>Otros</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="motivation-content">
-                <div class="motivation-intro">
-                    <p>La transición hacia fuentes de energía renovables requiere soluciones innovadoras para el almacenamiento de energía. La energía solar y eólica, aunque abundantes, son intermitentes por naturaleza. CupraTherm aborda este desafío crítico proporcionando soluciones eficientes de almacenamiento de energía térmica.</p>
-                </div>
-                <div class="motivation-grid">
-                    <div class="motivation-card">
-                        <div class="card-icon">🌍</div>
-                        <h3>Acción Climática</h3>
-                        <p>Reduciendo emisiones de carbono al permitir una mayor integración de fuentes de energía renovable en la red eléctrica.</p>
-                    </div>
-                    <div class="motivation-card">
-                        <div class="card-icon">⚡</div>
-                        <h3>Seguridad Energética</h3>
-                        <p>Proporcionando almacenamiento confiable de energía para balancear las fluctuaciones de oferta y demanda en sistemas de energía renovable.</p>
-                    </div>
-                    <div class="motivation-card">
-                        <div class="card-icon">💰</div>
-                        <h3>Eficiencia Económica</h3>
-                        <p>Desarrollando soluciones de almacenamiento económicamente viables que puedan competir con métodos tradicionales.</p>
-                    </div>
-                    <div class="motivation-card">
-                        <div class="card-icon">🔬</div>
-                        <h3>Excelencia en Investigación</h3>
-                        <p>Avanzando en la comprensión científica del almacenamiento de energía térmica a través de investigación rigurosa y experimentación.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Technology Section -->
     <section id="technology" class="section">
-        <div class="container">
-            <h2 class="section-title">Nuestra Tecnología</h2>
-            <p class="section-intro">Almacenamiento térmico de calor sensible utilizando escoria de cobre (copper slag) en un sistema de lecho empaquetado (packed bed) que conecta energía renovable con demanda industrial.</p>
-            
-            <div class="technology-layout">
-                <!-- Main Visualization: Packed Bed + Icons on Perimeter -->
-                <div class="technology-main">
-                    <div class="packed-bed-container">
-                        <!-- Main packed bed visualization -->
-                        <div class="packed-bed-visual">
-                            <!-- Main circle overlay -->
-                            <img src="images/circle-main.svg" alt="Circle" class="circle-overlay">
-
-                            <!-- Packed bed background -->
-                            <img src="images/packed-bed.svg" alt="Packed Bed" class="packed-bed-base">
-                            
-                            <!-- Copper slag stone (enlarged from sphere) -->
-                            <img src="images/copper-slag-stone.svg" alt="Copper Slag" class="copper-slag-stone">
-                            
-                            <!-- Arrow connector from sphere to stone -->
-                            <img src="images/arrow-connector.svg" alt="Connector" class="arrow-connector">
-                        </div>
-
-                        <!-- Copper Slag Properties - Icons on Circle Perimeter -->
-                        <div class="slag-properties">
-                            <!-- Property 1: Top -->
-                            <div class="property-item">
-                                <div class="property-icon">
-                                    <img src="images/icon-byproduct.svg" alt="By-product icon" class="icon-svg">
-                                </div>
-                                <div class="property-content">
-                                    <h4>Subproducto de Pirometalurgia</h4>
-                                    <p>Residuo del proceso de fundición del cobre transformado en recurso valioso.</p>
-                                </div>
-                            </div>
-
-                            <!-- Property 2: Right -->
-                            <div class="property-item clickable">
-                                <a href="https://doi.org/10.1016/j.solener.2019.08.084" target="_blank" class="property-link">
-                                    <div class="property-icon">
-                                        <img src="images/icon-abundant.svg" alt="Abundant material icon" class="icon-svg">
-                                    </div>
-                                    <div class="property-content">
-                                        <h4>Material Abundante <span class="external-icon">↗</span></h4>
-                                        <p>Millones de toneladas disponibles anualmente en Chile.</p>
-                                    </div>
-                                </a>
-                            </div>
-
-                            <!-- Property 3: Bottom -->
-                            <div class="property-item clickable">
-                                <a href="https://doi.org/10.1016/j.applthermaleng.2020.115431" target="_blank" class="property-link">
-                                    <div class="property-icon">
-                                        <img src="images/icon-thermal.svg" alt="Thermal properties icon" class="icon-svg">
-                                    </div>
-                                    <div class="property-content">
-                                        <h4>Propiedades Térmicas Óptimas <span class="external-icon">↗</span></h4>
-                                        <p>Alta capacidad calorífica y estabilidad hasta 600°C.</p>
-                                    </div>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Opportunities Section - Horizontal Cards -->
-                <div class="opportunities-section">
-                    <h3 class="opportunities-title">Oportunidades</h3>
-                    <div class="opportunities-grid">
-                        <div class="opportunity-card">
-                            <div class="opportunity-number">01</div>
-                            <h4>Integración de Renovables</h4>
-                            <p>Almacenar excedentes de energía solar y eólica para uso continuo.</p>
-                        </div>
-
-                        <div class="opportunity-card">
-                            <div class="opportunity-number">02</div>
-                            <h4>Descarbonización Industrial</h4>
-                            <p>Suministrar calor de proceso reemplazando combustibles fósiles.</p>
-                        </div>
-
-                        <div class="opportunity-card">
-                            <div class="opportunity-number">03</div>
-                            <h4>Economía Circular</h4>
-                            <p>Valorizar residuos mineros cerrando ciclos productivos.</p>
-                        </div>
-
-                        <div class="opportunity-card">
-                            <div class="opportunity-number">04</div>
-                            <h4>Solución Escalable</h4>
-                            <p>Sistema modular adaptable a diferentes escalas industriales.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-heading narrow">
+          <p class="eyebrow">Tecnología</p>
+          <h2>Convertimos excedentes renovables en calor útil para la industria</h2>
+          <p id="motivation">CupraTherm transforma una paradoja energética en una oportunidad industrial: capturar electricidad renovable de bajo costo —que hoy incluso se vierte— para convertirla en calor de proceso almacenado, ayudando a descarbonizar operaciones térmicas de media y alta temperatura.</p>
         </div>
+
+        <div class="tech-story">
+          <article class="tech-block">
+            <div class="section-heading compact-heading">
+              <p class="eyebrow">Motivación</p>
+              <h3 class="section-subtitle">Chile tiene excedentes renovables, pero el calor industrial sigue siendo fósil</h3>
+              <p>La oportunidad está en conectar ambas realidades: electricidad renovable abundante y barata por un lado, y una demanda térmica intensiva que aún depende de combustibles fósiles por el otro.</p>
+            </div>
+            <figure class="full-figure-card">
+              <img src="images/tech-opportunity-problem.png" alt="Infografía sobre el problema térmico industrial y la oportunidad de los excedentes renovables en Chile" loading="lazy">
+            </figure>
+          </article>
+
+          <article class="tech-block">
+            <div class="section-heading compact-heading">
+              <p class="eyebrow">La solución</p>
+              <h3 class="section-subtitle">Una batería térmica modular para capturar, almacenar y suministrar calor</h3>
+              <p>El sistema se carga con resistencias eléctricas de alta eficiencia, almacena energía como calor sensible en escoria de cobre y la entrega más tarde como calor útil para procesos industriales, desacoplando la disponibilidad de electricidad del momento en que se necesita el calor.</p>
+            </div>
+            <figure class="full-figure-card">
+              <img src="images/tech-solution-process.png" alt="Infografía del funcionamiento de la batería térmica CupraTherm" loading="lazy">
+            </figure>
+          </article>
+
+          <article class="tech-block">
+            <div class="section-heading compact-heading">
+              <p class="eyebrow">Mercado y propuesta de valor</p>
+              <h3 class="section-subtitle">Diseñada para clientes libres que buscan calor competitivo y descarbonizado</h3>
+              <p>CupraTherm apunta a industrias con requerimientos de calor de media-alta temperatura y acceso a tarifas dinámicas, combinando menor costo energético, menor huella de carbono y menor exposición a la volatilidad de combustibles, además de valorizar un material abundante en Chile.</p>
+            </div>
+            <figure class="full-figure-card">
+              <img src="images/tech-market-benefits.png" alt="Infografía del mercado objetivo y beneficios clave de CupraTherm" loading="lazy">
+            </figure>
+          </article>
+        </div>
+
+        <p class="source-note">Fuentes: [1] Ministerio de Energía (2021) · [2] Agencia Internacional de la Energía (AIE) · [3] ACERA (2025) · [4] Informe DNV (2026).</p>
+      </div>
     </section>
 
-    <!-- Pilot Section -->
-    <section id="pilot" class="section">
-        <div class="container">
-            <h2 class="section-title">Proyecto Piloto</h2>
-            <p class="section-intro">CupraTherm propone una solución modular y escalable de almacenamiento térmico basada en containers, con múltiples configuraciones validadas experimentalmente.</p>
-            
-            <!-- Modular Proposal: Container + Description -->
-            <div class="pilot-modular">
-                <div class="modular-image">
-                    <img src="images/container_fig.svg" alt="Sistema Modular en Containers" class="container-fig">
-                </div>
-                <div class="modular-description">
-                    <h3>Propuesta Modular</h3>
-                    <p>La propuesta CupraTherm consiste en un <strong>sistema modular basado en containers</strong> que permite agregar o remover unidades de almacenamiento térmico según las necesidades específicas del proceso industrial o requerimiento energético.</p>
-                    
-                    <div class="modular-features">
-                        <div class="feature-item">
-                            <span class="feature-icon">📦</span>
-                            <div>
-                                <h4>Escalabilidad Industrial</h4>
-                                <p>Adaptable a diferentes escalas, desde aplicaciones piloto hasta plantas industriales completas.</p>
-                            </div>
-                        </div>
-                        <div class="feature-item">
-                            <span class="feature-icon">🔌</span>
-                            <div>
-                                <h4>Solución Plug & Play</h4>
-                                <p>Instalación rápida y flexible que se integra fácilmente con infraestructura existente.</p>
-                            </div>
-                        </div>
-                        <div class="feature-item">
-                            <span class="feature-icon">⚙️</span>
-                            <div>
-                                <h4>Configuración Personalizada</h4>
-                                <p>Permite ajustar capacidad, temperatura y flujo según demanda específica.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Pilot Configurations -->
-            <div class="pilot-configurations">
-                <h3>Configuraciones Experimentales</h3>
-                <p class="configs-intro">Hemos desarrollado y validado tres configuraciones de flujo en escala de laboratorio:</p>
-                
-                <div class="configs-grid">
-                    <!-- Configuration 1: Horizontal -->
-                    <a href="https://doi.org/10.1016/j.est.2025.116769" target="_blank" class="config-card">
-                        <div class="config-image">
-                            <img src="images/horizontal_bed.jpeg" alt="Configuración Horizontal">
-                        </div>
-                        <div class="config-info">
-                            <h4>Configuración Horizontal</h4>
-                            <p>Primera implementación experimental validada.</p>
-                            <span class="config-link">Ver publicación ↗</span>
-                        </div>
-                    </a>
-
-                    <!-- Configuration 2: Axial -->
-                    <div class="config-card in-review">
-                        <div class="config-image">
-                            <img src="images/isometric_axial_rock_bed.jpg" alt="Configuración Axial">
-                        </div>
-                        <div class="config-info">
-                            <h4>Configuración Axial</h4>
-                            <p>Flujo paralelo al eje del lecho empaquetado.</p>
-                            <span class="config-status">Publicación en revisión</span>
-                        </div>
-                    </div>
-
-                    <!-- Configuration 3: Radial -->
-                    <div class="config-card in-review">
-                        <div class="config-image">
-                            <img src="images/radial_bed.jpg" alt="Configuración Radial">
-                        </div>
-                        <div class="config-info">
-                            <h4>Configuración Radial</h4>
-                            <p>Flujo radial desde el centro hacia el exterior.</p>
-                            <span class="config-status">Publicación en revisión</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section id="pilot" class="section shaded">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Desarrollo experimental · TRL 3 a TRL 5–6</p>
+          <h2>Del banco de ensayo al sistema modular</h2>
+          <p>El desarrollo experimental ha evolucionado desde un lecho horizontal de 8 L (TRL 3) hasta un sistema modular de dos estanques de 125 L cada uno (TRL 5–6). El sistema permite operar con un estanque o conectar ambos en serie o en paralelo, estudiando el efecto de cada configuración sobre las temperaturas y la pérdida de presión.</p>
         </div>
+        <div class="cards prototype-grid">
+          <figure class="card figure-card">
+            <img src="images/horizontal_bed.jpeg" alt="Montaje experimental del lecho horizontal" loading="lazy">
+            <figcaption><h3>Lecho horizontal</h3><p>Montaje experimental documentado en el estudio publicado.</p></figcaption>
+          </figure>
+          <figure class="card figure-card">
+            <img src="images/prototype-axial-50l.webp" alt="Banco experimental con lecho axial de 50 litros" loading="lazy">
+            <figcaption><h3>Lecho axial · 50 L</h3><p>El aire circula en la dirección del eje del lecho.</p></figcaption>
+          </figure>
+          <figure class="card figure-card">
+            <img src="images/prototype-radial-15l.webp" alt="Banco experimental con lecho radial de 15 litros" loading="lazy">
+            <figcaption><h3>Lecho radial · 15 L</h3><p>Primer prototipo de flujo radial de esta secuencia experimental.</p></figcaption>
+          </figure>
+          <figure class="card figure-card">
+            <img src="images/prototype-radial-250l.webp" alt="Prototipo de almacenamiento térmico con lecho radial de 250 litros" loading="lazy">
+            <figcaption><h3>Lecho radial · 250 L</h3><p>Escalamiento de la configuración de flujo radial.</p></figcaption>
+          </figure>
+          <figure class="card figure-card">
+            <img src="images/prototype-modular-2x125l.webp" alt="Sistema modular CupraTherm con dos estanques de 125 litros en un contenedor" loading="lazy">
+            <figcaption><h3>CupraTherm · 2 × 125 L</h3><p>Sistema modular en contenedor, con operación en serie o en paralelo.</p></figcaption>
+          </figure>
+        </div>
+      </div>
     </section>
 
-    <!-- Results Section -->
-    <section id="results" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Resultados de Simulación</h2>
-            <p class="section-intro">Nuestros estudios integrales de simulación proporcionan información sobre las características de rendimiento del sistema CupraTherm bajo diversas condiciones de operación.</p>
-            
-            <div class="results-grid">
-                <div class="result-card">
-                    <div class="placeholder-image result-image">
-                        <span>Gráfico de Simulación 1</span>
-                    </div>
-                    <h3>Rendimiento Térmico</h3>
-                    <p>Análisis de tasas de transferencia de calor y distribuciones de temperatura a lo largo del medio de almacenamiento.</p>
-                </div>
-                <div class="result-card">
-                    <div class="placeholder-image result-image">
-                        <span>Gráfico de Simulación 2</span>
-                    </div>
-                    <h3>Análisis de Eficiencia</h3>
-                    <p>Evaluación de la eficiencia del sistema bajo condiciones variables de carga y temperaturas ambientales.</p>
-                </div>
-                <div class="result-card">
-                    <div class="placeholder-image result-image">
-                        <span>Gráfico de Simulación 3</span>
-                    </div>
-                    <h3>Estabilidad a Largo Plazo</h3>
-                    <p>Simulación del rendimiento del sistema durante períodos operacionales extendidos.</p>
-                </div>
-            </div>
-
-            <div class="key-findings">
-                <h3>Hallazgos Clave</h3>
-                <ul>
-                    <li>Los resultados de simulación demuestran capacidades eficientes de almacenamiento de energía térmica</li>
-                    <li>El sistema muestra rendimiento estable en los rangos de temperatura de operación</li>
-                    <li>Los estudios de optimización de transferencia de calor guían el diseño experimental</li>
-                    <li>Las predicciones del modelo se alinean bien con las observaciones experimentales</li>
-                </ul>
-            </div>
+    <section id="results" class="section">
+      <div class="container">
+        <div class="section-heading narrow">
+          <p class="eyebrow">Resultados</p>
+          <h2>Resultados que respaldan el escalamiento</h2>
+          <p>Una trayectoria de prototipos, ensayos y operación acumulada respalda el avance de CupraTherm desde pruebas de laboratorio hasta una solución modular con desempeño energético validado.</p>
+          <a class="text-link" href="#dashboard">Ir al explorador de ensayos <span aria-hidden="true">→</span></a>
         </div>
+        <div class="results-metrics">
+          <article class="card metric-card">
+            <strong>5+</strong>
+            <h3>prototipos desarrollados</h3>
+            <p>Desde configuraciones tempranas de laboratorio hasta el sistema modular actual en contenedor.</p>
+          </article>
+          <article class="card metric-card">
+            <strong>700+</strong>
+            <h3>horas de operación</h3>
+            <p>Acumuladas entre todos los prototipos y campañas experimentales desarrolladas hasta la fecha.</p>
+          </article>
+          <article class="card metric-card">
+            <strong>&gt; 90%</strong>
+            <h3>eficiencia round-trip</h3>
+            <p>Alcanzada en la iteración más reciente del sistema, validando su desempeño energético.</p>
+          </article>
+          <article class="card metric-card">
+            <strong>≈ 50 kWh</strong>
+            <h3>de capacidad de almacenamiento</h3>
+            <p>Lograda en la configuración actual del sistema modular con dos estanques de 125 litros.</p>
+          </article>
+        </div>
+        <div class="cards two results-notes">
+          <article class="card">
+            <h3>Evolución tecnológica</h3>
+            <p>La experimentación ya supera las primeras pruebas de laboratorio y consolida una trayectoria de aprendizaje desde prototipos de menor escala hasta una solución modular, transportable y orientada a aplicaciones industriales reales.</p>
+          </article>
+          <article id="control" class="card">
+            <h3>Estado actual</h3>
+            <p>La última iteración representa un sistema de almacenamiento térmico cercano a validación en entorno relevante, combinando integración térmica, control, instrumentación y operación experimental en una plataforma escalable.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Control System Section -->
-    <section id="control" class="section">
-        <div class="container">
-            <h2 class="section-title">Sistema de Control</h2>
-            <p class="section-intro">El sistema de control de CupraTherm asegura una operación óptima a través de monitoreo avanzado y algoritmos de control automatizados.</p>
-            
-            <div class="control-content">
-                <div class="control-diagram">
-                    <div class="placeholder-image control-image">
-                        <span>Diagrama del Sistema de Control</span>
-                    </div>
-                </div>
-                <div class="control-details">
-                    <h3>Arquitectura del Sistema</h3>
-                    <p>Nuestro sistema de control integra múltiples sensores y actuadores para mantener un control preciso sobre el proceso de almacenamiento térmico.</p>
-                    
-                    <h4>Componentes</h4>
-                    <ul class="control-list">
-                        <li><strong>Sensores de Temperatura:</strong> Termocuplas de alta precisión distribuidas por todo el sistema</li>
-                        <li><strong>Controladores de Flujo:</strong> Bombas de velocidad variable para la circulación del fluido de transferencia de calor</li>
-                        <li><strong>Adquisición de Datos:</strong> Monitoreo y registro en tiempo real de todos los parámetros del sistema</li>
-                        <li><strong>Algoritmo de Control:</strong> Estrategias de control adaptativo para carga y descarga óptimas</li>
-                    </ul>
-                    
-                    <h4>Características</h4>
-                    <ul class="control-list">
-                        <li>Monitoreo y visualización en tiempo real</li>
-                        <li>Procedimientos automatizados de apagado de seguridad</li>
-                        <li>Capacidades de acceso y control remoto</li>
-                        <li>Registro de datos para análisis de rendimiento</li>
-                    </ul>
-                </div>
-            </div>
+    <section id="dashboard" class="section dashboard-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Datos experimentales</p>
+          <h2>Dashboard de ensayos</h2>
+          <p>Selecciona ensayos, compara señales y explora la evolución del perfil térmico durante la carga y la descarga.</p>
         </div>
+        <div class="embed">
+          <div class="embed-bar">
+            <strong>Explorador experimental</strong>
+            <a id="dashboard-link" target="_blank" rel="noopener noreferrer" hidden>Abrir en otra pestaña ↗</a>
+          </div>
+          <p id="dashboard-status" class="embed-status" role="status">El dashboard todavía no está disponible en esta versión del sitio.</p>
+          <iframe id="dashboard-frame" title="Dashboard de ensayos de CupraTherm" loading="lazy" hidden></iframe>
+          <noscript><p class="embed-status">Activa JavaScript para acceder al explorador de ensayos.</p></noscript>
+        </div>
+      </div>
     </section>
 
-    <!-- Publications Section -->
-    <section id="publications" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Publicaciones</h2>
-            <p class="section-intro">Nuestras contribuciones de investigación al campo del almacenamiento de energía térmica. Haz clic en los enlaces a continuación para acceder a nuestros artículos publicados.</p>
-            
-            <div class="publications-list">
-                <div class="publication-item">
-                    <div class="pub-icon">📄</div>
-                    <div class="pub-content">
-                        <h3>Título de Publicación 1</h3>
-                        <p class="pub-authors">Autores: [Nombres de autores por agregar]</p>
-                        <p class="pub-journal">Revista: [Nombre de revista por agregar]</p>
-                        <p class="pub-year">Año: [Año de publicación]</p>
-                        <a href="#" class="pub-link">Ver Artículo →</a>
-                    </div>
-                </div>
-                <div class="publication-item">
-                    <div class="pub-icon">📄</div>
-                    <div class="pub-content">
-                        <h3>Título de Publicación 2</h3>
-                        <p class="pub-authors">Autores: [Nombres de autores por agregar]</p>
-                        <p class="pub-journal">Revista: [Nombre de revista por agregar]</p>
-                        <p class="pub-year">Año: [Año de publicación]</p>
-                        <a href="#" class="pub-link">Ver Artículo →</a>
-                    </div>
-                </div>
-                <div class="publication-item">
-                    <div class="pub-icon">📄</div>
-                    <div class="pub-content">
-                        <h3>Título de Publicación 3</h3>
-                        <p class="pub-authors">Autores: [Nombres de autores por agregar]</p>
-                        <p class="pub-journal">Revista: [Nombre de revista por agregar]</p>
-                        <p class="pub-year">Año: [Año de publicación]</p>
-                        <a href="#" class="pub-link">Ver Artículo →</a>
-                    </div>
-                </div>
-            </div>
-            
-            <p class="publications-note">Se agregarán publicaciones adicionales a medida que estén disponibles.</p>
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Investigación</p>
+          <h2>Publicaciones</h2>
         </div>
+        <a class="article-link card" href="https://doi.org/10.1016/j.est.2025.116769">
+          <div><h3>Estudio experimental del lecho horizontal</h3><p>Journal of Energy Storage · 2025</p></div><span aria-hidden="true">↗</span>
+        </a>
+      </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <h3>CupraTherm</h3>
-                    <p>Avanzando en tecnología de almacenamiento de energía térmica para un futuro sustentable.</p>
-                </div>
-                <div class="footer-links">
-                    <h4>Enlaces Rápidos</h4>
-                    <ul>
-                        <li><a href="#technology">Tecnología</a></li>
-                        <li><a href="#motivation">Motivación</a></li>
-                        <li><a href="#pilot">Piloto</a></li>
-                        <li><a href="#results">Resultados</a></li>
-                        <li><a href="#control">Sistema de Control</a></li>
-                        <li><a href="#publications">Publicaciones</a></li>
-                    </ul>
-                </div>
-                <div class="footer-contact">
-                    <h4>Contacto</h4>
-                    <p>Para más información sobre CupraTherm, por favor contacta al equipo de investigación.</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 Proyecto CupraTherm. Todos los derechos reservados.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="js/main.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/grupo-solar.png" alt="" loading="lazy">
+        <div><strong>Grupo Solar UC</strong><p>Pontificia Universidad Católica de Chile</p></div>
+      </div>
+      <a href="#home">Volver al inicio ↑</a>
+    </div>
+  </footer>
+  <script src="js/dashboard-config.js" defer></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
