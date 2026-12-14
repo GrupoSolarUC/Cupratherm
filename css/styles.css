@@ -558,3 +558,107 @@ iframe { display: block; width: 100%; height: clamp(38rem, 85vh, 70rem); border:
     justify-content: center;
   }
 }
+
+
+/* --- Visual refinements for technology section with generated images --- */
+.tech-overview-visual {
+  align-items: stretch;
+}
+.tech-hero-figure,
+.context-hero-figure {
+  margin: 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, #f7fafd 0%, #ffffff 100%);
+}
+.tech-hero-figure img,
+.context-hero-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.tech-hero-figure figcaption,
+.context-hero-figure figcaption {
+  padding-top: .85rem;
+  margin-top: .8rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.45;
+}
+.context-hero-figure {
+  margin-bottom: 1rem;
+}
+.scheme-step .process-image {
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  object-position: center;
+  margin-bottom: 1rem;
+}
+.visual-icon-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.visual-icon-card {
+  display: grid;
+  align-content: start;
+  gap: .2rem;
+}
+.visual-icon-card img {
+  width: min(11rem, 100%);
+  margin-inline: auto;
+  margin-bottom: .3rem;
+}
+.visual-icon-card h4 {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.25;
+  color: var(--ink);
+}
+.visual-icon-card p {
+  margin-top: .45rem;
+}
+@media (max-width: 70rem) {
+  .visual-icon-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .visual-icon-grid > :last-child {
+    grid-column: span 2;
+  }
+}
+@media (max-width: 56rem) {
+  .visual-icon-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .visual-icon-grid > :last-child {
+    grid-column: auto;
+  }
+}
+
+/* Esquemas técnicos vectoriales: sin efectos 3D, brillos ni sombras. */
+#technology .card {box-shadow:none;}
+#technology .tech-hero-figure, #technology .context-hero-figure {background:#fff;}
+#technology .tech-hero-figure {display:flex;flex-direction:column;justify-content:center;}
+#technology .tech-hero-figure img {width:min(100%, 25rem);margin:auto;}
+#technology .context-hero-figure img {width:min(100%, 54rem);margin:auto;}
+#technology .scheme-step .process-image {aspect-ratio:360/225; height:auto;object-fit:contain;}
+#technology .visual-icon-card img {width:5.5rem;margin:0 0 .7rem;}
+#technology .visual-icon-card {padding:1.4rem;}
+#technology .step-index {background:#edf2f5;color:var(--navy);border:1px solid var(--line);}
+#technology .insight-banner {background:#f4f6f8;}
+#technology .architecture-strip div {background:#edf2f5;color:var(--navy);border-color:var(--line);}
+
+/* Esquemas técnicos vectoriales: sin efectos 3D, brillos ni sombras. */
+#technology .card {box-shadow:none;}
+#technology .tech-hero-figure, #technology .context-hero-figure {background:#fff;}
+#technology .tech-hero-figure {display:flex;flex-direction:column;justify-content:center;}
+#technology .tech-hero-figure img {width:min(100%, 25rem);margin:auto;}
+#technology .context-hero-figure img {width:min(100%, 54rem);margin:auto;}
+#technology .scheme-step .process-image {aspect-ratio:360/225; height:auto;object-fit:contain;}
+#technology .visual-icon-card img {width:5.5rem;margin:0 0 .7rem;}
+#technology .visual-icon-card {padding:1.4rem;}
+#technology .step-index {background:#edf2f5;color:var(--navy);border:1px solid var(--line);}
+#technology .insight-banner {background:#f4f6f8;}
+#technology .architecture-strip div {background:#edf2f5;color:var(--navy);border-color:var(--line);}
