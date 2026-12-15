@@ -243,8 +243,8 @@
           <h2>Del banco experimental a una plataforma modular</h2>
           <p>El desarrollo experimental ha evolucionado desde un lecho horizontal de 8 L (TRL 3) hasta una plataforma completamente automatizada de dos estanques de 125 L cada uno, integrada en un módulo (TRL 5–6). En esta etapa, el foco está en desarrollar y validar la estrategia de control para distintas configuraciones de operación —con un estanque o con ambos conectados en serie o en paralelo—, habilitando el escalamiento hacia sistemas de múltiples estanques.</p>
         </div>
-        <div class="prototype-carousel" data-carousel>
-          <button class="carousel-nav prev" type="button" aria-label="Prototipo anterior">‹</button>
+        <div class="prototype-carousel" data-carousel role="region" aria-label="Galería de prototipos">
+          <button class="carousel-nav prev" type="button" aria-label="Prototipo anterior" hidden>‹</button>
           <div class="prototype-stage" aria-label="Carrusel de desarrollo experimental">
             <figure class="card figure-card prototype-slide" data-slide>
               <img src="images/horizontal_bed.jpeg" alt="Montaje experimental del lecho horizontal" loading="lazy">
@@ -267,13 +267,14 @@
               <figcaption><h3>CupraTherm · 2 × 125 L</h3><p>Plataforma modular completamente automatizada, concebida como base para escalar a sistemas de múltiples estanques.</p></figcaption>
             </figure>
           </div>
-          <button class="carousel-nav next" type="button" aria-label="Siguiente prototipo">›</button>
-          <div class="carousel-dots" role="tablist" aria-label="Seleccionar prototipo">
-            <button type="button" aria-label="Ir al prototipo 1"></button>
-            <button type="button" aria-label="Ir al prototipo 2"></button>
-            <button type="button" aria-label="Ir al prototipo 3"></button>
-            <button type="button" aria-label="Ir al prototipo 4"></button>
-            <button type="button" aria-label="Ir al prototipo 5"></button>
+          <button class="carousel-nav next" type="button" aria-label="Siguiente prototipo" hidden>›</button>
+          <p class="carousel-status" aria-live="polite" hidden></p>
+          <div class="carousel-thumbnails" role="group" aria-label="Seleccionar prototipo" hidden>
+            <button type="button" aria-label="Ver Lecho horizontal · 8 L" aria-pressed="false"><img src="images/horizontal_bed.jpeg" alt="" loading="lazy"><span>Lecho horizontal · 8 L</span></button>
+            <button type="button" aria-label="Ver Lecho axial · 50 L" aria-pressed="false"><img src="images/prototype-axial-50l.webp" alt="" loading="lazy"><span>Lecho axial · 50 L</span></button>
+            <button type="button" aria-label="Ver Lecho radial · 15 L" aria-pressed="false"><img src="images/prototype-radial-15l.webp" alt="" loading="lazy"><span>Lecho radial · 15 L</span></button>
+            <button type="button" aria-label="Ver Lecho radial · 250 L" aria-pressed="false"><img src="images/prototype-radial-250l.webp" alt="" loading="lazy"><span>Lecho radial · 250 L</span></button>
+            <button type="button" aria-label="Ver CupraTherm · 2 × 125 L" aria-pressed="false"><img src="images/prototype-modular-2x125l.webp" alt="" loading="lazy"><span>CupraTherm · 2 × 125 L</span></button>
           </div>
         </div>
       </div>
