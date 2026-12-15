@@ -52,7 +52,7 @@ h3 { font-size: 1.15rem; letter-spacing: -.012em; }
 .secondary:hover { background: #ffffff20; }
 .hero a:focus-visible { outline-color: white; }
 .hero-figure { background: white; border: 1px solid #fff3; border-radius: var(--radius); padding: 1rem; box-shadow: 0 16px 50px #08192a55; color: var(--muted); }
-.hero-figure img { width: 100%; aspect-ratio: 1.45; object-fit: contain; }
+.hero-figure img { width: 100%; height: auto; object-fit: contain; }
 .hero-figure figcaption { font-size: .84rem; border-top: 1px solid var(--line); padding-top: .55rem; text-align: center; }
 .section { padding-block: clamp(3rem, 6vw, 5.25rem); }
 .shaded, .dashboard-section { background: var(--surface); border-block: 1px solid var(--line); }
@@ -708,3 +708,18 @@ iframe { display: block; width: 100%; height: clamp(38rem, 85vh, 70rem); border:
   .carousel-thumbnails button { padding: .2rem; font-size: .61rem; overflow-wrap: anywhere; }
   .carousel-thumbnails button img { height: 3.1rem; }
 }
+
+/* Referencias científicas: ficha bibliográfica y acceso al artículo. */
+#publications .publication-list { display: grid; gap: .85rem; max-width: 70rem; }
+#publications .publication-entry { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 1.2rem; padding: 1.35rem 1.5rem; }
+#publications .publication-content { min-width: 0; }
+#publications .publication-journal { color: var(--blue-mid); font-size: .84rem; font-weight: 700; margin: 0 0 .5rem; }
+#publications .publication-entry h3 { line-height: 1.38; font-size: clamp(1.02rem, 1.5vw, 1.2rem); text-wrap: initial; }
+#publications h3 a { text-decoration: none; }
+#publications h3 a:hover { text-decoration: underline; text-underline-offset: .2em; }
+#publications .publication-authors { font-size: .94rem; line-height: 1.5; margin-top: .55rem; }
+#publications .publication-doi { font-size: .79rem; margin-top: .45rem; overflow-wrap: anywhere; }
+#publications .publication-action { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; border: 1px solid var(--line); border-radius: .5rem; padding: .6rem .85rem; white-space: nowrap; text-decoration: none; font-size: .86rem; font-weight: 700; color: var(--navy); }
+#publications .publication-action:hover { border-color: var(--blue-mid); background: var(--surface); }
+#publications .publication-action span { color: var(--copper); }
+@media (max-width: 43rem) { #publications .publication-entry { grid-template-columns: minmax(0,1fr); gap: .8rem; padding: 1.1rem; } #publications .publication-action { justify-self: start; } }
