@@ -6,7 +6,7 @@ Sitio del proyecto CupraTherm de Grupo Solar UC. Describe la tecnología, el ban
 
 Sirve la raíz de este repositorio como sitio estático. Los recursos usan rutas relativas para funcionar bajo el subdirectorio de GitHub Pages.
 
-Para integrar el dashboard en GitHub Pages, inicia el dashboard existente en un servidor con HTTPS e indica su URL en `js/dashboard-config.js`. El servidor del dashboard debe permitir que el dominio de la web lo inserte en un iframe. Con la URL vacía, la página muestra un aviso de disponibilidad. GitHub Pages sirve HTML, CSS y JavaScript, mientras que la aplicación Dash requiere un proceso Python.
+El visor CupraTherm está integrado en visor/index.html. Abre index.html o publica el contenido de esta carpeta en GitHub Pages. Las series son descargables por cualquier visitante. Revisa su autorización antes de publicar. El perfil interpola linealmente entre muestras sin extrapolar. Plotly.js se incluye localmente.
 
 ## Sitio y dashboard en un mismo servidor
 
@@ -21,3 +21,4 @@ Las imágenes, gráficos y material visual del sitio pertenecen a Grupo Solar UC
 ## Modelo 3D del piloto experimental
 
 El visor en `modelo-3d/index.html` incluye Three.js localmente y se integra mediante iframe. Requiere WebGL para la interacción y no requiere CDN ni servidor Python. Las vistas estáticas sirven de respaldo. La geometría es aproximada y permite exportación OBJ; revisar su alcance de divulgación antes de publicar.
+

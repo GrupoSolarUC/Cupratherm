@@ -3,7 +3,7 @@ if (dashboardUrl) {
   try {
     const url = new URL(dashboardUrl, document.baseURI);
     const sameOrigin = url.origin === window.location.origin;
-    if (url.protocol === "https:" || (sameOrigin && url.protocol === "http:")) {
+    if ((location.protocol === "file:" && dashboardUrl === "visor/index.html") || url.protocol === "https:" || (sameOrigin && url.protocol === "http:")) {
       const frame = document.querySelector("#dashboard-frame");
       const link = document.querySelector("#dashboard-link");
       frame.src = url.href;
@@ -48,3 +48,4 @@ if (dashboardUrl) {
   carousel.classList.add('is-ready');
   [prev, next, thumbnails, status].forEach(element => { element.hidden = false; });
 })();
+
