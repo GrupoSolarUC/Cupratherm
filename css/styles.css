@@ -728,3 +728,22 @@ iframe { display: block; width: 100%; height: clamp(38rem, 85vh, 70rem); border:
 #model-3d{background:white}.model-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:0 0 1.4rem}.model-facts div{padding:.85rem 1.2rem;border-left:2px solid var(--copper);background:var(--surface);border-radius:0 .5rem .5rem 0}.model-facts strong,.model-facts span{display:block}.model-facts strong{font-size:1.22rem;line-height:1.3;color:var(--navy)}.model-facts span{color:var(--muted);font-size:.84rem;margin-top:.3rem}
 .model-embed{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:white}.model-embed-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.7rem 1.2rem;padding:.95rem 1.2rem;background:var(--surface);border-bottom:1px solid var(--line)}.model-embed-bar strong{display:block;color:var(--navy)}.model-embed-bar div>span{display:block;color:var(--muted);font-size:.85rem}.model-embed-bar a{font-size:.86rem;font-weight:700;text-decoration:none;border:1px solid var(--line);background:white;padding:.55rem .8rem;border-radius:.5rem;color:var(--navy)}.model-embed-bar a:hover{border-color:var(--blue-mid)}.model-frame{height:clamp(45rem,82vh,56rem);width:100%;border:0;display:block}.model-support{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-top:1rem;color:var(--muted);font-size:.9rem}.model-support a{white-space:nowrap;color:var(--copper);font-weight:650}.model-note{font-size:.82rem;color:var(--muted);margin-top:.6rem}
 @media(max-width:760px){.model-frame{height:59rem}.model-facts{gap:.5rem}.model-facts div{padding:.65rem .55rem}.model-facts strong{font-size:1rem}.model-facts span{font-size:.74rem}.model-support{flex-direction:column;gap:.35rem}}@media(max-width:380px){.model-frame{height:65rem}}
+
+
+/* Sección de solución / despliegue */
+.solution-section { background: white; }
+.solution-highlights { display:flex; flex-wrap:wrap; gap:.65rem; margin: 1rem 0 1.4rem; }
+.solution-highlights span { display:inline-flex; align-items:center; padding:.55rem .9rem; border-radius:999px; border:1px solid var(--line); background:var(--surface); color:var(--navy); font-weight:650; font-size:.92rem; }
+.solution-flow-grid { display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap:1rem; margin-top: .9rem; }
+.solution-card { display:grid; align-content:start; padding:0; overflow:hidden; }
+.solution-figure { margin:0; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcfe 0%, #f4f6f9 100%); }
+.solution-figure img { width:100%; height:auto; display:block; aspect-ratio: 4 / 3; object-fit:cover; }
+.solution-copy { padding:1.2rem 1.25rem 1.35rem; }
+.solution-copy h3 { font-size:1.18rem; }
+.solution-benefits-grid { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap:1rem; margin-top:1rem; }
+.solution-list-card h3 { font-size:1.18rem; }
+.solution-list-card .bullet-list { margin-top:.9rem; }
+.solution-banner { margin-top:1rem; }
+.hero-figure > figcaption:empty { display:none; }
+@media (max-width: 70rem) { .solution-flow-grid { grid-template-columns: 1fr; } }
+@media (max-width: 56rem) { .solution-benefits-grid { grid-template-columns: 1fr; } }
