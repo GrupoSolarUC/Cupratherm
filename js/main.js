@@ -28,7 +28,7 @@ if (dashboardUrl) {
   const thumbnails = carousel.querySelector('.carousel-thumbnails');
   const buttons = Array.from(thumbnails.querySelectorAll('button'));
   const status = carousel.querySelector('.carousel-status');
-  let active = Math.floor(slides.length / 2);
+  let active = 0;
   function show(index) {
     active = (index + slides.length) % slides.length;
     slides.forEach((slide, i) => { slide.hidden = i !== active; });

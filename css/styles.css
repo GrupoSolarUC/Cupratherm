@@ -747,3 +747,51 @@ iframe { display: block; width: 100%; height: clamp(38rem, 85vh, 70rem); border:
 .hero-figure > figcaption:empty { display:none; }
 @media (max-width: 70rem) { .solution-flow-grid { grid-template-columns: 1fr; } }
 @media (max-width: 56rem) { .solution-benefits-grid { grid-template-columns: 1fr; } }
+
+/* V19 · Recorrido editorial: oportunidad, tecnología, implementación y evidencia. */
+.hero-grid { grid-template-columns: minmax(0,1.02fr) minmax(0,1fr); gap:clamp(1.5rem,4vw,4rem); padding-block:clamp(3rem,6.5vw,5.75rem); }
+.hero h1 {font-size:clamp(2.45rem,4.3vw,4.35rem);line-height:1.07;}
+.hero-intro {max-width:48ch;}
+.hero-industrial {padding:.55rem;box-shadow:none;}
+.hero-industrial img {border-radius:calc(var(--radius) - .35rem);}
+.narrative-section .section-heading {max-width:57rem;}
+.narrative-context {margin-bottom:1rem;align-items:stretch;}
+.narrative-context .formal-card-head h3 {font-size:1.2rem;line-height:1.3;}
+.narrative-context .stat-tile {min-height:8.4rem;align-content:center;}
+.narrative-context .card > p {font-size:.96rem;}
+.narrative-chart {padding:1rem 1.5rem;}
+.narrative-chart img {width:min(100%,56rem);height:auto;margin-inline:auto;}
+.narrative-chart figcaption {margin-top:.25rem;text-align:center;}
+#technology .scheme-step {padding:1.2rem;}
+#technology .scheme-step h3 {font-size:1.25rem;}
+#technology .scheme-step p {font-size:.96rem;}
+.technology-value {display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.4fr);gap:clamp(1rem,4vw,3rem);align-items:center;margin-top:2.2rem;}
+.technology-market > p:not(.mini-label) {color:var(--muted);margin-top:.7rem;}
+.narrative-values {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;}
+.narrative-values .value-item {background:white;border:1px solid var(--line);border-radius:.75rem;padding:1rem;}
+.narrative-values .value-item strong {font-size:1rem;color:var(--navy);}
+.narrative-values .value-item span {font-size:.9rem;line-height:1.45;}
+.solution-overview {display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(1rem,3vw,2.75rem);align-items:center;}
+.solution-module {padding:.65rem;}
+.solution-module img {width:100%;height:auto;}
+.solution-attributes {display:grid;gap:.8rem;}
+.solution-attributes > div {border-left:2px solid var(--copper);padding:.15rem 0 .15rem 1rem;}
+.solution-attributes h3 {font-size:1.13rem;}
+.solution-attributes p {color:var(--muted);margin-top:.25rem;font-size:.94rem;}
+.deployment-subtitle {margin-top:2.3rem;margin-bottom:.75rem;}
+.solution-flow-grid {grid-template-columns:repeat(3,minmax(0,1fr));}
+.solution-figure {background:white;}
+.solution-figure img {object-fit:contain;height:auto;aspect-ratio:4/3;}
+.solution-copy {padding:1rem 1.15rem 1.2rem;}
+.solution-copy .mini-label {margin-top:0;margin-bottom:.45rem;}
+.solution-copy p:not(.mini-label) {font-size:.94rem;}
+.results-transition {display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.2rem;}
+.results-transition p {color:var(--muted);font-size:.9rem;}
+.data-button {background:var(--navy);color:white;white-space:nowrap;}
+.data-button:hover {background:var(--blue-mid);}
+#pilot .prototype-carousel {max-width:70rem;}
+#model-3d .section-heading {margin-bottom:1.4rem;}
+@media(max-width:56rem){.technology-value,.solution-overview {grid-template-columns:1fr;}.solution-flow-grid {grid-template-columns:repeat(3,minmax(0,1fr));}.solution-copy {padding:.9rem;}.solution-copy h3 {font-size:1rem;}.results-transition {align-items:flex-start;flex-direction:column;}}
+@media(max-width:43rem){.hero-grid {grid-template-columns:1fr;}.hero-industrial {max-width:100%;}.narrative-values,.solution-flow-grid {grid-template-columns:1fr;}.narrative-context .stat-tile {min-height:0;}.narrative-chart {padding:.55rem;}.solution-copy {padding:1rem;}.solution-copy h3 {font-size:1.15rem;}}
+@media(min-width:56.01rem){#technology .process-scheme{grid-template-columns:repeat(3,minmax(0,1fr));}#technology .process-scheme > :last-child{grid-column:auto;}}
+@media(max-width:56rem){.solution-flow-grid{grid-template-columns:1fr;}.solution-figure img{max-height:25rem;}.solution-copy h3{font-size:1.15rem;}}
