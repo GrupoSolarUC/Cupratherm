@@ -17,3 +17,7 @@ Desde la raíz del sitio ejecuta `python deploy/serve.py` y abre `http://127.0.0
 ## Créditos
 
 Las imágenes, gráficos y material visual del sitio pertenecen a Grupo Solar UC, Pontificia Universidad Católica de Chile. Su reproducción, distribución o uso fuera del contexto de CupraTherm requiere autorización expresa del grupo.
+
+## Modelo 3D del piloto experimental
+
+El visor en `modelo-3d/index.html` incluye Three.js localmente y se integra mediante iframe. Requiere WebGL para la interacción y no requiere CDN ni servidor Python. Las vistas estáticas sirven de respaldo. La geometría es aproximada y permite exportación OBJ; revisar su alcance de divulgación antes de publicar.
